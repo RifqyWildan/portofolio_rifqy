@@ -1,1 +1,0 @@
-# tugas-uts-praktikum-aplikasi-bergerak
